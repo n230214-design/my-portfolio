@@ -8,7 +8,7 @@
 
 body {
     background-color: #050b2e;
-    color: #00ffff;
+    color: white;
     font-family: Arial, sans-serif;
     line-height: 1.7;
 }
@@ -19,29 +19,29 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #00ffff;
+    border-bottom: 1px solid white;
     flex-wrap: wrap;
     gap: 15px;
 }
 
 header h2 {
-    color: #00ffff;
+    color: white;
 }
 
 nav a {
-    color: #00ffff;
+    color: white;
     text-decoration: none;
     margin-left: 15px;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: #ff00ff;
+    color: powderblue;
     text-decoration: underline;
 }
 
 i {
-    color: #ff00ff;
+    color: powderblue;
     margin-right: 5px;
 }
 
@@ -52,7 +52,7 @@ section {
 }
 
 h1, h2, h3 {
-    color: #00ffff;
+    color: white;
     margin-bottom: 20px;
 }
 
@@ -78,10 +78,10 @@ table {
 }
 
 th, td {
-    border: 1px solid #00ffff;
+    border: 1px solid white;
     padding: 14px;
     text-align: left;
-    color: #00ffff;
+    color: white;
 }
 
 th {
@@ -100,10 +100,10 @@ tr:hover {
 
 .skills-list span {
     background-color: #101b55;
-    color: #00ffff;
+    color: white;
     padding: 10px 22px;
     border-radius: 5px;
-    border: 1px solid #00ffff;
+    border: 1px solid white;
     transition: 0.3s;
 }
 
@@ -114,7 +114,7 @@ tr:hover {
 
 .project-card {
     background-color: #080f3a;
-    color: #00ffff;
+    color: white;
     padding: 25px;
     border: 1px solid #ff00ff;
     max-width: 500px;
@@ -122,7 +122,7 @@ tr:hover {
 }
 
 a {
-    color: #00ffff;
+    color: white;
 }
 
 a:hover {
@@ -133,6 +133,6 @@ footer {
     text-align: center;
     padding: 20px;
     background-color: #080f3a;
-    color: #00ffff;
-    border-top: 1px solid #00ffff;
+    color: white;
+    border-top: 1px solid white;
 }
